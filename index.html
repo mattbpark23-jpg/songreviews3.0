@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Paid to Review Music</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #191414;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 480px;
+            margin: 0 auto;
+            width: 100%;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .logo {
+            width: 50px;
+            height: 50px;
+            background: #1DB954;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: bold;
+            color: #191414;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 12px rgba(29, 185, 84, 0.3);
+        }
+
+        .notification {
+            background: #282828;
+            border: 1px solid #404040;
+            border-radius: 8px;
+            padding: 16px 20px;
+            margin-bottom: 30px;
+            text-align: center;
+            animation: slideIn 0.5s ease-out;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .notification-text {
+            font-size: 14px;
+            font-weight: 500;
+            color: #ffffff;
+        }
+
+        .notification-time {
+            color: #b3b3b3;
+            font-size: 14px;
+        }
+
+        .notification-dot {
+            width: 8px;
+            height: 8px;
+            background: #1DB954;
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.5;
+            }
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 0;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 12px;
+            color: #ffffff;
+            letter-spacing: -0.5px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            color: #b3b3b3;
+            margin-bottom: 35px;
+            font-weight: 400;
+        }
+
+        .steps {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 0;
+        }
+
+        .step {
+            background: #282828;
+            border: 1px solid #404040;
+            border-radius: 8px;
+            padding: 18px 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .step:hover {
+            background: #2a2a2a;
+            border-color: #1DB954;
+        }
+
+        .step-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            flex-shrink: 0;
+        }
+
+        .step-icon.green {
+            background: rgba(29, 185, 84, 0.15);
+            color: #1DB954;
+        }
+
+        .step-icon.blue {
+            background: rgba(29, 185, 84, 0.15);
+            color: #1DB954;
+        }
+
+        .step-icon.purple {
+            background: rgba(29, 185, 84, 0.15);
+            color: #1DB954;
+        }
+
+        .step-content {
+            flex-grow: 1;
+            text-align: left;
+        }
+
+        .step-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 4px;
+            color: #ffffff;
+        }
+
+        .step-title .highlight {
+            color: #1DB954;
+        }
+
+        .step-desc {
+            font-size: 14px;
+            color: #b3b3b3;
+        }
+
+        .cta-button {
+            background: #1DB954;
+            color: #ffffff;
+            font-size: 18px;
+            font-weight: 700;
+            border: none;
+            border-radius: 500px;
+            padding: 18px 24px;
+            width: 100%;
+            cursor: pointer;
+            box-shadow: none;
+            transition: all 0.3s ease;
+            margin-top: 40px;
+            margin-bottom: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-size: 14px;
+        }
+
+        .cta-button:hover {
+            background: #1ed760;
+            transform: scale(1.04);
+        }
+
+        .cta-button:active {
+            transform: scale(1);
+        }
+
+        .trustpilot {
+            background: #ffffff;
+            border: none;
+            border-radius: 50px;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin: 0 auto;
+            max-width: fit-content;
+        }
+
+        .trustpilot-text {
+            color: #191919;
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        .stars {
+            display: flex;
+            align-items: center;
+            gap: 2px;
+        }
+
+        .star-box {
+            background: #00b67a;
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            color: white;
+        }
+
+        .star-box.half {
+            background: linear-gradient(90deg, #00b67a 70%, #dcdce6 70%);
+        }
+
+        .star-box.empty {
+            background: #dcdce6;
+        }
+
+        .trustpilot-logo {
+            color: #00b67a;
+            font-weight: 700;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        @media (max-height: 700px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+            .notification {
+                padding: 15px;
+                margin-bottom: 20px;
+            }
+            .step {
+                padding: 14px 16px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .container {
+                padding: 40px 20px;
+            }
+            .hero h1 {
+                font-size: 42px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <div class="notification">
+            <div class="notification-dot"></div>
+            <div class="notification-text" id="notification">Sarah T. just got accepted to review music</div>
+            <div class="notification-time" id="notif-time">• 2 min ago</div>
+        </div>
+
+        <div class="hero">
+            <h1>Get Paid to Review Music</h1>
+            <p>Earn money listening to songs and sharing your opinions</p>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-icon green">👤</div>
+                    <div class="step-content">
+                        <div class="step-title">Enter your <span class="highlight">basic info.</span></div>
+                        <div class="step-desc">Quick registration with email and phone</div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-icon blue">📝</div>
+                    <div class="step-content">
+                        <div class="step-title">Answer a <span class="highlight">quick survey.</span></div>
+                        <div class="step-desc">Tell us about your music preferences</div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-icon purple">✓</div>
+                    <div class="step-content">
+                        <div class="step-title">Listen and <span class="highlight">get paid.</span></div>
+                        <div class="step-desc">Get paid for every song you review</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button class="cta-button" onclick="handleClaim()">
+            Start Reviewing Music
+        </button>
+
+        <div class="trustpilot">
+            <span class="trustpilot-text">Excellent</span>
+            <span class="stars">
+                <span class="star-box">★</span>
+                <span class="star-box">★</span>
+                <span class="star-box">★</span>
+                <span class="star-box">★</span>
+                <span class="star-box half">★</span>
+            </span>
+            <span class="trustpilot-logo">★ Trustpilot</span>
+        </div>
+    </div>
+
+    <script>
+        // Randomize notification
+        const notifications = [
+            { name: "Sarah T.", time: 2 },
+            { name: "Michael B.", time: 5 },
+            { name: "Jessica L.", time: 8 },
+            { name: "David K.", time: 3 },
+            { name: "Amanda R.", time: 7 },
+            { name: "Chris P.", time: 4 }
+        ];
+
+        function updateNotification() {
+            const notif = notifications[Math.floor(Math.random() * notifications.length)];
+            document.getElementById('notification').textContent = 
+                `${notif.name} just got accepted to review music`;
+            document.getElementById('notif-time').textContent = 
+                `• ${notif.time} min ago`;
+        }
+
+        // Update notification every 8 seconds
+        setInterval(updateNotification, 8000);
+
+        function handleClaim() {
+            // Redirect to affiliate offer
+            window.location.href = 'https://gloffers.org/aff_c?offer_id=1970&aff_id=159284';
+        }
+    </script>
+</body>
+</html>
